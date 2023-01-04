@@ -1,1 +1,1 @@
-[授權為 CC-BY-SA + MIT開放授權]
+授權為 [CC-BY-SA](https://zh.wikipedia.org/zh-tw/Wikipedia%3ACC_BY-SA_3.0%E5%8D%8F%E8%AE%AE%E6%96%87%E6%9C%AC) + MIT開放授權
